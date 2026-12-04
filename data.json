@@ -1,28 +1,6 @@
 {
- "updated": 1796372278.6246278,
+ "updated": 1796404514.268742,
  "trends": [
-  {
-   "term": "game of thrones",
-   "sources": [
-    "Google Trends"
-   ],
-   "strength": 100,
-   "coins": {
-    "count": 1,
-    "new48h": 0,
-    "top": "THRONES",
-    "top_vol24h": 2,
-    "top_fdv": 3506,
-    "top_liq": 43,
-    "top_chg24h": -2.34
-   },
-   "potential": 36,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
   {
    "term": "Chi McBride",
    "sources": [
@@ -33,37 +11,47 @@
     "count": 1,
     "new48h": 1,
     "top": "Mcbride",
-    "top_vol24h": 26,
+    "top_vol24h": 9,
     "top_fdv": 1898,
     "top_liq": 0,
-    "top_chg24h": 1.33
+    "top_chg24h": null
    },
    "potential": 31,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Perpetuals",
+   "term": "cheers actor tim cunningham",
+   "sources": [
+    "Google Trends"
+   ],
+   "strength": 100,
+   "coins": {
+    "count": 0
+   },
+   "potential": 30,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1796404514.268742,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "Binance Alpha Spotlight",
    "sources": [
     "CoinGecko"
    ],
-   "strength": 83,
+   "strength": 100,
    "coins": {
-    "count": 2,
-    "new48h": 0,
-    "top": "ZLP",
-    "top_vol24h": 80,
-    "top_fdv": 0,
-    "top_liq": 2313,
-    "top_chg24h": 8.46
+    "count": 0
    },
-   "potential": 29,
+   "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -79,12 +67,12 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "mario kart world patch notes",
+   "term": "al-nassr vs al qadsiah",
    "sources": [
     "Google Trends"
    ],
@@ -95,7 +83,7 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -106,18 +94,18 @@
    ],
    "strength": 100,
    "coins": {
-    "count": 29,
-    "new48h": 17,
+    "count": 30,
+    "new48h": 16,
     "top": "Warren",
-    "top_vol24h": 301554,
-    "top_fdv": 1822,
-    "top_liq": 1822,
-    "top_chg24h": -85.3
+    "top_vol24h": 281147,
+    "top_fdv": 1995,
+    "top_liq": 1995,
+    "top_chg24h": -84.43
    },
    "potential": 25,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -128,18 +116,18 @@
    ],
    "strength": 96,
    "coins": {
-    "count": 7,
+    "count": 6,
     "new48h": 1,
     "top": "alfred",
-    "top_vol24h": 56,
-    "top_fdv": 1945,
+    "top_vol24h": 29,
+    "top_fdv": 1853,
     "top_liq": 0,
-    "top_chg24h": 1.46
+    "top_chg24h": -1.03
    },
    "potential": 25,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -155,12 +143,28 @@
    "potential": 25,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "chris evans",
+   "term": "Venice Ecosystem",
+   "sources": [
+    "CoinGecko"
+   ],
+   "strength": 83,
+   "coins": {
+    "count": 0
+   },
+   "potential": 24,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1796404514.268742,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "blue alert",
    "sources": [
     "Google Trends"
    ],
@@ -171,7 +175,7 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -187,51 +191,7 @@
    "potential": 22,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "Derivatives",
-   "sources": [
-    "CoinGecko"
-   ],
-   "strength": 100,
-   "coins": {
-    "count": 29,
-    "new48h": 19,
-    "top": "CCJ",
-    "top_vol24h": 42143,
-    "top_fdv": 0,
-    "top_liq": 0,
-    "top_chg24h": -100
-   },
-   "potential": 21,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "Jensen Huang",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 80,
-   "coins": {
-    "count": 27,
-    "new48h": 11,
-    "top": "Huang",
-    "top_vol24h": 508220,
-    "top_fdv": 22367,
-    "top_liq": 17,
-    "top_chg24h": 233
-   },
-   "potential": 21,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -247,12 +207,12 @@
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "yaroslav amosov",
+   "term": "galatasaray vs rizespor",
    "sources": [
     "Google Trends"
    ],
@@ -263,7 +223,7 @@
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -274,18 +234,40 @@
    ],
    "strength": 68,
    "coins": {
-    "count": 5,
-    "new48h": 2,
+    "count": 6,
+    "new48h": 3,
     "top": "Nidal",
-    "top_vol24h": 3549,
-    "top_fdv": 16956,
-    "top_liq": 8444,
-    "top_chg24h": -16.47
+    "top_vol24h": 1464,
+    "top_fdv": 19289,
+    "top_liq": 8941,
+    "top_chg24h": 2.42
    },
    "potential": 18,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796372278.6246278,
+   "assessed_at": 1796404514.268742,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "Jensen Huang",
+   "sources": [
+    "Wikipedia"
+   ],
+   "strength": 80,
+   "coins": {
+    "count": 27,
+    "new48h": 19,
+    "top": "Jensen",
+    "top_vol24h": 2400,
+    "top_fdv": 1872,
+    "top_liq": 0,
+    "top_chg24h": -28.31
+   },
+   "potential": 14,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1796404514.268742,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   }
