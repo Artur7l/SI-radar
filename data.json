@@ -1,8 +1,30 @@
 {
- "updated": 1796858266.3406694,
+ "updated": 1796901954.9150882,
  "trends": [
   {
-   "term": "servicio de ciudadanía e inmigración de los estados unidos",
+   "term": "Alexandria Ocasio-Cortez",
+   "sources": [
+    "Wikipedia"
+   ],
+   "strength": 88,
+   "coins": {
+    "count": 3,
+    "new48h": 0,
+    "top": "AOC",
+    "top_vol24h": 107,
+    "top_fdv": 2990,
+    "top_liq": 0,
+    "top_chg24h": -10.38
+   },
+   "potential": 31,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1796901954.9150882,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "bay news 9",
    "sources": [
     "Google Trends"
    ],
@@ -13,12 +35,12 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Primitive accumulation",
+   "term": "Alan Jackson",
    "sources": [
     "Wikipedia"
    ],
@@ -29,12 +51,12 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Robinhood Chain Meme",
+   "term": "Real World Assets (RWA)",
    "sources": [
     "CoinGecko"
    ],
@@ -45,12 +67,28 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
    "term": "Killing of Jacky Jie Cai Liang",
+   "sources": [
+    "Wikipedia"
+   ],
+   "strength": 96,
+   "coins": {
+    "count": 0
+   },
+   "potential": 28,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1796901954.9150882,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": ".xxx",
    "sources": [
     "Wikipedia"
    ],
@@ -61,12 +99,12 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "sheriff country spinoff news",
+   "term": "marlyne barrett chicago med tribute",
    "sources": [
     "Google Trends"
    ],
@@ -77,7 +115,7 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -86,41 +124,41 @@
    "sources": [
     "Wikipedia"
    ],
-   "strength": 76,
+   "strength": 72,
    "coins": {
     "count": 1,
     "new48h": 0,
     "top": "neethao",
-    "top_vol24h": 404,
-    "top_fdv": 4808,
-    "top_liq": 2034,
-    "top_chg24h": -17.02
-   },
-   "potential": 27,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": ".xxx",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 84,
-   "coins": {
-    "count": 0
+    "top_vol24h": 370,
+    "top_fdv": 3012,
+    "top_liq": 1576,
+    "top_chg24h": -39.03
    },
    "potential": 25,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "boomer esiason",
+   "term": "Made in USA",
+   "sources": [
+    "CoinGecko"
+   ],
+   "strength": 83,
+   "coins": {
+    "count": 0
+   },
+   "potential": 24,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1796901954.9150882,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "australia national cricket team vs new zealand national cricket team",
    "sources": [
     "Google Trends"
    ],
@@ -131,7 +169,7 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -147,50 +185,50 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Alexandria Ocasio-Cortez",
+   "term": "Frank Miller",
    "sources": [
     "Wikipedia"
    ],
-   "strength": 88,
+   "strength": 84,
    "coins": {
     "count": 4,
-    "new48h": 1,
-    "top": "Senate",
-    "top_vol24h": 1885,
-    "top_fdv": 137,
+    "new48h": 4,
+    "top": "FRANK",
+    "top_vol24h": 315,
+    "top_fdv": 1732,
     "top_liq": 0,
-    "top_chg24h": -91.84
+    "top_chg24h": -3.25
    },
-   "potential": 23,
+   "potential": 22,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Jeff Bezos",
+   "term": "Primitive accumulation",
    "sources": [
     "Wikipedia"
    ],
-   "strength": 72,
+   "strength": 76,
    "coins": {
     "count": 0
    },
-   "potential": 21,
+   "potential": 22,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "dylan larkin",
+   "term": "kathleen turner",
    "sources": [
     "Google Trends"
    ],
@@ -201,34 +239,12 @@
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Frank Miller",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 96,
-   "coins": {
-    "count": 11,
-    "new48h": 11,
-    "top": "R.I.P FRANK",
-    "top_vol24h": 43600,
-    "top_fdv": 1198,
-    "top_liq": 1209,
-    "top_chg24h": -95.24
-   },
-   "potential": 20,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "List of highest-grossing Indian films",
+   "term": "Jeff Bezos",
    "sources": [
     "Wikipedia"
    ],
@@ -239,29 +255,7 @@
    "potential": 20,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "Derivatives",
-   "sources": [
-    "CoinGecko"
-   ],
-   "strength": 83,
-   "coins": {
-    "count": 18,
-    "new48h": 13,
-    "top": "RAM",
-    "top_vol24h": 36701,
-    "top_fdv": 0,
-    "top_liq": 0,
-    "top_chg24h": -100
-   },
-   "potential": 17,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1796858266.3406694,
+   "assessed_at": 1796901954.9150882,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   }
