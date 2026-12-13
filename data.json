@@ -1,110 +1,84 @@
 {
- "updated": 1797074670.179598,
+ "updated": 1797131317.4029803,
  "trends": [
   {
-   "term": "tnf this week",
-   "sources": [
-    "Google Trends"
-   ],
-   "strength": 100,
-   "coins": {
-    "count": 0
-   },
-   "potential": 30,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "The Game Awards 2026",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 100,
-   "coins": {
-    "count": 0
-   },
-   "potential": 30,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "Yield Farming",
-   "sources": [
-    "CoinGecko"
-   ],
-   "strength": 100,
-   "coins": {
-    "count": 0
-   },
-   "potential": 30,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "Benjamin Netanyahu",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 84,
-   "coins": {
-    "count": 3,
-    "new48h": 0,
-    "top": "Netanyahu",
-    "top_vol24h": 166,
-    "top_fdv": 1869,
-    "top_liq": 0,
-    "top_chg24h": -5.98
-   },
-   "potential": 30,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "Don McLean",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 96,
-   "coins": {
-    "count": 0
-   },
-   "potential": 28,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "car accident lawyer near me",
+   "term": "blueface",
    "sources": [
     "Google Trends"
    ],
    "strength": 90,
+   "coins": {
+    "count": 1,
+    "new48h": 1,
+    "top": "BLUEFACE",
+    "top_vol24h": 792,
+    "top_fdv": 4,
+    "top_liq": 0,
+    "top_chg24h": -99.04
+   },
+   "potential": 32,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1797131317.4029803,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "sixers",
+   "sources": [
+    "Google Trends"
+   ],
+   "strength": 100,
+   "coins": {
+    "count": 0
+   },
+   "potential": 30,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1797131317.4029803,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "Anthony Joshua",
+   "sources": [
+    "Wikipedia"
+   ],
+   "strength": 100,
+   "coins": {
+    "count": 5,
+    "new48h": 5,
+    "top": "ANTHONY",
+    "top_vol24h": 459,
+    "top_fdv": 1621,
+    "top_liq": 0,
+    "top_chg24h": -4.44
+   },
+   "potential": 27,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1797131317.4029803,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "Killing of JonBenét Ramsey",
+   "sources": [
+    "Wikipedia"
+   ],
+   "strength": 92,
    "coins": {
     "count": 0
    },
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Killing of JonBenét Ramsey",
+   "term": "Martin Bakole",
    "sources": [
     "Wikipedia"
    ],
@@ -115,50 +89,50 @@
    "potential": 26,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Manni L. Perez",
+   "term": "Tyson Fury",
    "sources": [
     "Wikipedia"
    ],
-   "strength": 72,
+   "strength": 96,
    "coins": {
-    "count": 3,
-    "new48h": 1,
-    "top": "Lucia",
-    "top_vol24h": 64,
-    "top_fdv": 1602,
+    "count": 4,
+    "new48h": 2,
+    "top": "Fury",
+    "top_vol24h": 270,
+    "top_fdv": 1642,
     "top_liq": 0,
-    "top_chg24h": -3.09
+    "top_chg24h": 0.11
    },
    "potential": 25,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Binance Buildkey TGE",
+   "term": "Deontay Wilder",
    "sources": [
-    "CoinGecko"
+    "Wikipedia"
    ],
-   "strength": 83,
+   "strength": 84,
    "coins": {
     "count": 0
    },
-   "potential": 24,
+   "potential": 25,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "texas lottery",
+   "term": "colorado basketball",
    "sources": [
     "Google Trends"
    ],
@@ -169,12 +143,12 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Punch (monkey)",
+   "term": "Wrestlepalooza (2026)",
    "sources": [
     "Wikipedia"
    ],
@@ -185,12 +159,34 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Eamonn Holmes",
+   "term": "Neobank",
+   "sources": [
+    "CoinGecko"
+   ],
+   "strength": 83,
+   "coins": {
+    "count": 7,
+    "new48h": 3,
+    "top": "HYRA",
+    "top_vol24h": 3084,
+    "top_fdv": 3542,
+    "top_liq": 3542,
+    "top_chg24h": -3.27
+   },
+   "potential": 22,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1797131317.4029803,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "Oleksandr Usyk",
    "sources": [
     "Wikipedia"
    ],
@@ -201,12 +197,28 @@
    "potential": 22,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "canelo álvarez",
+   "term": ".xxx",
+   "sources": [
+    "Wikipedia"
+   ],
+   "strength": 72,
+   "coins": {
+    "count": 0
+   },
+   "potential": 21,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1797131317.4029803,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "appletv",
    "sources": [
     "Google Trends"
    ],
@@ -217,12 +229,12 @@
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": ".xxx",
+   "term": "Killing of Jacky Jie Cai Liang",
    "sources": [
     "Wikipedia"
    ],
@@ -233,29 +245,29 @@
    "potential": 20,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Gadi Eisenkot",
+   "term": "Launchpad",
    "sources": [
-    "Wikipedia"
+    "CoinGecko"
    ],
-   "strength": 92,
+   "strength": 100,
    "coins": {
-    "count": 25,
-    "new48h": 17,
-    "top": "Eisenkot",
-    "top_vol24h": 2085,
-    "top_fdv": 3295,
-    "top_liq": 2785,
-    "top_chg24h": -71.07
+    "count": 19,
+    "new48h": 7,
+    "top": "ASPER",
+    "top_vol24h": 11528,
+    "top_fdv": 0,
+    "top_liq": 3893,
+    "top_chg24h": -10.6
    },
-   "potential": 16,
+   "potential": 18,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797074670.179598,
+   "assessed_at": 1797131317.4029803,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   }
