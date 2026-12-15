@@ -1,30 +1,30 @@
 {
- "updated": 1797232364.89924,
+ "updated": 1797306174.788834,
  "trends": [
   {
-   "term": "codex",
+   "term": "Deen Castronovo",
    "sources": [
-    "Google Trends"
+    "Wikipedia"
    ],
-   "strength": 70,
+   "strength": 88,
    "coins": {
-    "count": 6,
-    "new48h": 2,
-    "top": "CDXR",
-    "top_vol24h": 777490,
-    "top_fdv": 41284448,
-    "top_liq": 1659781,
-    "top_chg24h": -0.16
+    "count": 1,
+    "new48h": 1,
+    "top": "DEEN ",
+    "top_vol24h": 647,
+    "top_fdv": 1603,
+    "top_liq": 0,
+    "top_chg24h": -5.46
    },
-   "potential": 50,
-   "verdict": "Mittel",
+   "potential": 31,
+   "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "new orleans pelicans vs sacramento kings",
+   "term": "cam heyward",
    "sources": [
     "Google Trends"
    ],
@@ -35,12 +35,12 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Parallelized EVM",
+   "term": "Privacy Coins",
    "sources": [
     "CoinGecko"
    ],
@@ -51,7 +51,7 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -67,12 +67,12 @@
    "potential": 28,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "UFC 335",
+   "term": ".xxx",
    "sources": [
     "Wikipedia"
    ],
@@ -83,12 +83,12 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "trump news",
+   "term": "james marsden",
    "sources": [
     "Google Trends"
    ],
@@ -99,28 +99,12 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": ".xxx",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 88,
-   "coins": {
-    "count": 0
-   },
-   "potential": 26,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "Dick Van Dyke",
+   "term": "Paul Martin",
    "sources": [
     "Wikipedia"
    ],
@@ -128,43 +112,21 @@
    "coins": {
     "count": 2,
     "new48h": 2,
-    "top": "DVD",
-    "top_vol24h": 901,
-    "top_fdv": 1613,
+    "top": "Paul",
+    "top_vol24h": 1659,
+    "top_fdv": 1616,
     "top_liq": 0,
-    "top_chg24h": -25.81
+    "top_chg24h": -43.53
    },
    "potential": 26,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Lee Majors",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 100,
-   "coins": {
-    "count": 29,
-    "new48h": 29,
-    "top": "R.I.P LEE",
-    "top_vol24h": 14542229,
-    "top_fdv": 53292,
-    "top_liq": 0,
-    "top_chg24h": 47.04
-   },
-   "potential": 25,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "Deen Castronovo",
+   "term": "Dick Van Dyke",
    "sources": [
     "Wikipedia"
    ],
@@ -175,7 +137,7 @@
    "potential": 25,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -191,12 +153,12 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "tarkov maintenance",
+   "term": "marlo thomas",
    "sources": [
     "Google Trends"
    ],
@@ -207,7 +169,7 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -223,28 +185,50 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Diego Lopes (fighter)",
+   "term": "G20",
    "sources": [
     "Wikipedia"
    ],
    "strength": 76,
    "coins": {
-    "count": 0
+    "count": 30,
+    "new48h": 29,
+    "top": "G20",
+    "top_vol24h": 9284943,
+    "top_fdv": 37698,
+    "top_liq": 0,
+    "top_chg24h": 14.53
    },
-   "potential": 22,
+   "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Farrah Fawcett",
+   "term": "jj watt",
+   "sources": [
+    "Google Trends"
+   ],
+   "strength": 70,
+   "coins": {
+    "count": 0
+   },
+   "potential": 21,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1797306174.788834,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "Patsy Ramsey",
    "sources": [
     "Wikipedia"
    ],
@@ -255,7 +239,29 @@
    "potential": 20,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1797232364.89924,
+   "assessed_at": 1797306174.788834,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "Lee Majors",
+   "sources": [
+    "Wikipedia"
+   ],
+   "strength": 100,
+   "coins": {
+    "count": 30,
+    "new48h": 30,
+    "top": "R.I.P LEE",
+    "top_vol24h": 16,
+    "top_fdv": 1548,
+    "top_liq": 0,
+    "top_chg24h": -5.59
+   },
+   "potential": 18,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1797306174.788834,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   }
