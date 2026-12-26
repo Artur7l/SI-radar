@@ -1,5 +1,5 @@
 {
- "updated": 1798286243.3658612,
+ "updated": 1798306328.5919201,
  "trends": [
   {
    "term": "Werwulf",
@@ -19,7 +19,7 @@
    "potential": 43,
    "verdict": "Mittel",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -41,7 +41,7 @@
    "potential": 39,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -52,8 +52,8 @@
    ],
    "strength": 88,
    "coins": {
-    "count": 10,
-    "new48h": 4,
+    "count": 9,
+    "new48h": 2,
     "top": "Clint",
     "top_vol24h": 5565880,
     "top_fdv": 6757528,
@@ -63,12 +63,12 @@
    "potential": 35,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "aston villa vs leeds",
+   "term": "hull vs liverpool",
    "sources": [
     "Google Trends"
    ],
@@ -79,7 +79,7 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -95,12 +95,12 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Made in USA",
+   "term": "Real World Assets (RWA)",
    "sources": [
     "CoinGecko"
    ],
@@ -111,7 +111,7 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -127,7 +127,7 @@
    "potential": 28,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -143,12 +143,12 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "illinois football",
+   "term": "trail blazers vs wizards",
    "sources": [
     "Google Trends"
    ],
@@ -159,7 +159,7 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -181,7 +181,7 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -197,12 +197,12 @@
    "potential": 25,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Solana Meme",
+   "term": "Made in USA",
    "sources": [
     "CoinGecko"
    ],
@@ -213,12 +213,12 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "pointclickcare outage",
+   "term": "sophie cunningham",
    "sources": [
     "Google Trends"
    ],
@@ -229,7 +229,7 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -245,12 +245,12 @@
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "marilee burt",
+   "term": "the debut movie",
    "sources": [
     "Google Trends"
    ],
@@ -261,7 +261,7 @@
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798286243.3658612,
+   "assessed_at": 1798306328.5919201,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   }
