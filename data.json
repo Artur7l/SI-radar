@@ -1,5 +1,5 @@
 {
- "updated": 1798615269.0960615,
+ "updated": 1798644400.2266276,
  "trends": [
   {
    "term": "Clint Eastwood",
@@ -9,22 +9,22 @@
    "strength": 76,
    "coins": {
     "count": 10,
-    "new48h": 6,
+    "new48h": 5,
     "top": "Clint",
     "top_vol24h": 2077573,
-    "top_fdv": 47883,
+    "top_fdv": 144692,
     "top_liq": 0,
-    "top_chg24h": 13.06
+    "top_chg24h": 242
    },
    "potential": 31,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "aaron taylor johnson",
+   "term": "crwd stock",
    "sources": [
     "Google Trends"
    ],
@@ -35,7 +35,7 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -51,12 +51,12 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Account Abstraction",
+   "term": "Automated Market Maker (AMM)",
    "sources": [
     "CoinGecko"
    ],
@@ -67,7 +67,7 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -83,7 +83,7 @@
    "potential": 28,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -99,12 +99,12 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "lakers standings",
+   "term": "pltr stock",
    "sources": [
     "Google Trends"
    ],
@@ -115,7 +115,7 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -131,7 +131,7 @@
    "potential": 26,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -147,12 +147,12 @@
    "potential": 25,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Automated Market Maker (AMM)",
+   "term": "Binance Alpha Spotlight",
    "sources": [
     "CoinGecko"
    ],
@@ -163,12 +163,12 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "lakers schedule",
+   "term": "meghan markle",
    "sources": [
     "Google Trends"
    ],
@@ -179,7 +179,7 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -190,18 +190,18 @@
    ],
    "strength": 80,
    "coins": {
-    "count": 28,
-    "new48h": 16,
-    "top": "Cuba",
-    "top_vol24h": 546807,
-    "top_fdv": 1689,
-    "top_liq": 3273,
-    "top_chg24h": -98.12
+    "count": 29,
+    "new48h": 17,
+    "top": "CUBA",
+    "top_vol24h": 3123373,
+    "top_fdv": 8537191,
+    "top_liq": 0,
+    "top_chg24h": 19814
    },
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -217,12 +217,12 @@
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "a24",
+   "term": "andy kim",
    "sources": [
     "Google Trends"
    ],
@@ -233,7 +233,7 @@
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
@@ -249,7 +249,7 @@
    "potential": 20,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798615269.0960615,
+   "assessed_at": 1798644400.2266276,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   }
