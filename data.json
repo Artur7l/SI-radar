@@ -1,30 +1,8 @@
 {
- "updated": 1798830225.8926888,
+ "updated": 1798850613.5507355,
  "trends": [
   {
-   "term": "Werwulf",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 92,
-   "coins": {
-    "count": 2,
-    "new48h": 2,
-    "top": "WERWULF",
-    "top_vol24h": 15499,
-    "top_fdv": 36948,
-    "top_liq": 0,
-    "top_chg24h": 60.01
-   },
-   "potential": 35,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "rose bowl postponed",
+   "term": "cfp bracket",
    "sources": [
     "Google Trends"
    ],
@@ -35,28 +13,12 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": ".xxx",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 100,
-   "coins": {
-    "count": 0
-   },
-   "potential": 30,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "AI Applications",
+   "term": "Real World Assets (RWA)",
    "sources": [
     "CoinGecko"
    ],
@@ -67,28 +29,34 @@
    "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "King (2026 film)",
+   "term": "uae",
    "sources": [
-    "Wikipedia"
+    "Google Trends"
    ],
-   "strength": 96,
+   "strength": 50,
    "coins": {
-    "count": 0
+    "count": 2,
+    "new48h": 0,
+    "top": "Squaer",
+    "top_vol24h": 3,
+    "top_fdv": 22898,
+    "top_liq": 22261,
+    "top_chg24h": null
    },
-   "potential": 28,
+   "potential": 30,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "jensen huang nvidia stock donation",
+   "term": "michael j fox",
    "sources": [
     "Google Trends"
    ],
@@ -99,44 +67,28 @@
    "potential": 27,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Irandu Vaanam",
+   "term": "Base Native",
    "sources": [
-    "Wikipedia"
+    "CoinGecko"
    ],
-   "strength": 88,
+   "strength": 83,
    "coins": {
     "count": 0
    },
-   "potential": 26,
+   "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Harry Potter (TV series)",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 84,
-   "coins": {
-    "count": 0
-   },
-   "potential": 25,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "generational tobacco ban",
+   "term": "mavericks vs rockets",
    "sources": [
     "Google Trends"
    ],
@@ -147,44 +99,12 @@
    "potential": 24,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Mary Bell",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 80,
-   "coins": {
-    "count": 0
-   },
-   "potential": 24,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "National Payments Corporation of India",
-   "sources": [
-    "Wikipedia"
-   ],
-   "strength": 72,
-   "coins": {
-    "count": 0
-   },
-   "potential": 21,
-   "verdict": "Niedrig",
-   "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
-   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
-   "risk": "Memecoins verlieren oft schnell an Wert."
-  },
-  {
-   "term": "mcu r-rated film avengers doomsday",
+   "term": "where is the national championship game 2027",
    "sources": [
     "Google Trends"
    ],
@@ -195,67 +115,147 @@
    "potential": 21,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Peter Walker (actor)",
+   "term": "andys",
    "sources": [
-    "Wikipedia"
+    "Google Trends"
    ],
-   "strength": 68,
+   "strength": 60,
+   "coins": {
+    "count": 2,
+    "new48h": 2,
+    "top": "SANDY",
+    "top_vol24h": 181,
+    "top_fdv": 1510,
+    "top_liq": 0,
+    "top_chg24h": -19.06
+   },
+   "potential": 21,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1798850613.5507355,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "Trump-Affiliated",
+   "sources": [
+    "CoinGecko"
+   ],
+   "strength": 67,
    "coins": {
     "count": 0
    },
    "potential": 20,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "Derivatives",
+   "term": "AI Applications",
    "sources": [
     "CoinGecko"
    ],
-   "strength": 83,
+   "strength": 50,
    "coins": {
-    "count": 29,
-    "new48h": 27,
-    "top": "REVOLUT",
-    "top_vol24h": 14749,
-    "top_fdv": 0,
-    "top_liq": 0,
-    "top_chg24h": -100
+    "count": 0
    },
-   "potential": 16,
+   "potential": 15,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   },
   {
-   "term": "New Year's Eve",
+   "term": "spider man movies",
    "sources": [
-    "Wikipedia"
+    "Google Trends"
    ],
-   "strength": 76,
+   "strength": 40,
    "coins": {
-    "count": 11,
-    "new48h": 11,
-    "top": "party",
-    "top_vol24h": 16472,
-    "top_fdv": 6067811,
-    "top_liq": 0,
-    "top_chg24h": 13907
+    "count": 0
    },
-   "potential": 14,
+   "potential": 12,
    "verdict": "Niedrig",
    "mode": "Regeln",
-   "assessed_at": 1798830225.8926888,
+   "assessed_at": 1798850613.5507355,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "DePIN",
+   "sources": [
+    "CoinGecko"
+   ],
+   "strength": 33,
+   "coins": {
+    "count": 8,
+    "new48h": 1,
+    "top": "ESIM",
+    "top_vol24h": 2180,
+    "top_fdv": 11591734,
+    "top_liq": 1862,
+    "top_chg24h": -7.75
+   },
+   "potential": 9,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1798850613.5507355,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "who is the gang of eight",
+   "sources": [
+    "Google Trends"
+   ],
+   "strength": 30,
+   "coins": {
+    "count": 0
+   },
+   "potential": 9,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1798850613.5507355,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "sidney crosby",
+   "sources": [
+    "Google Trends"
+   ],
+   "strength": 20,
+   "coins": {
+    "count": 0
+   },
+   "potential": 6,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1798850613.5507355,
+   "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
+   "risk": "Memecoins verlieren oft schnell an Wert."
+  },
+  {
+   "term": "Automated Market Maker (AMM)",
+   "sources": [
+    "CoinGecko"
+   ],
+   "strength": 17,
+   "coins": {
+    "count": 0
+   },
+   "potential": 5,
+   "verdict": "Niedrig",
+   "mode": "Regeln",
+   "assessed_at": 1798850613.5507355,
    "reason": "Regelbasierte Schätzung aus Trendstärke, vorhandenen Coins und Volumen.",
    "risk": "Memecoins verlieren oft schnell an Wert."
   }
